@@ -573,6 +573,9 @@ func _refresh(at_build: bool = false) -> void:
 			e.set_active(ok)
 		if e.kind == "lamp":
 			_switch_light(str(e.data.get("light", "")), Game.has_flag("lamp_" + str(e.data.get("id", ""))), not at_build)
+	for l: Dictionary in data.get("lights", []):
+		if l.has("if_flag"):
+			_switch_light(str(l.get("id", "")), Game.cond_ok(l), not at_build)
 	var wants_follower := Game.has_flag("wick_joined") and bool(data.get("companion", false))
 	if wants_follower and follower == null:
 		var start := player.position - player.facing * float(Game.tuning.get("follow_distance", 24))

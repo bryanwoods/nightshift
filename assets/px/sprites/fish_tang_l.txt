@@ -1,0 +1,13 @@
+# fish_tang_l 13x9
+# A tang fish swimming left.
+
+@sprite
+....kkkk.....
+...kqqqqk..k.
+..kuqkkqqk.kl
+.kuqkqqkqqkll
+kxqqqqqkqqlyk
+.kqqqkqqqqkll
+..kqqqqqqk.kl
+...kkqqkk...k
+.....kk......

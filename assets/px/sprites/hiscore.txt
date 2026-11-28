@@ -1,0 +1,87 @@
+# hiscore 16x32
+# The town sheet: hiscore_battle at half size, with the face drawn again by hand.
+# Painted: lit from the top left, rounded forms, a cool rim on the shadow side.
+# rules: viewpoint, outline, characters
+
+@down_0
+................
+..kkkkkkkkkkkk..
+.kfffffffsssddk.
+.kffmlmlmlmlddk.
+.kfsssmsssddddk.
+.kfsssylylddddk.
+.kfsdddddnnnddk.
+.kEEkkkkkkkkqqk.
+.kEEkkkkkkkkqqk.
+.kEEkkkkkkkkqqk.
+.kEEkwwkkwwkqqk.
+.kEEkkkkkkkkqqkk
+.kEEkkkkkkkkdqfs
+.kEEkkwkkwkkdqss
+kkEEkkkwwkkkdqsd
+fsEpkkkkkkkkdqfd
+fsEpssssssssdqdn
+fsEppppppddddqkk
+ssEffhfsssssdqk.
+sdEfsssssssddqk.
+sdEfssssdddedqk.
+ddEppdddddddqqk.
+lnEpppddddddqqk.
+kkEpppdddddnqqk.
+.kEppddddddnqqk.
+.kEpddddddnnqqk.
+.kEpdddddnnnqqk.
+.kEddddddnnnqqk.
+..kddddddnsnqk..
+...kksdkkfsdk...
+...kfsskkfdsk...
+...ksddkksddk...
+
+@down_1
+................
+..kkkkkkkkkkkk..
+.kfffffffsssddk.
+.kfflmlmlmlmddk.
+.kfsssysssddddk.
+.kfsssddmdddddk.
+.kfsdddddnnnddk.
+.kEEkkkkkkkkqqk.
+.kEEkkkkkkkkqqk.
+.kEEkkkkkkkkqqk.
+.kEEkwwkkwwkqqk.
+.kEEkkkkkkkkqqk.
+.kEEkkkkkkkkdqkk
+.kEEkkwkkwkkdqfs
+kkEEkkkwwkkkdqss
+fsEpkkkkkkkkdqsd
+fsEpssssssssdqdn
+ssEppppppddddqkk
+sdEffhfsssssdqk.
+sdEfsssssssddqk.
+ddEfssssdddedqk.
+lnEppdddddddqqk.
+kkEpppddddddqqk.
+.kEpppdddddnqqk.
+.kEppddddddnqqk.
+.kEpddddddnnqqk.
+.kEpdddddnnnqqk.
+.kEddddddnnnqqk.
+..kddddddnsnqk..
+...kksdkkfsdk...
+...kfsskkfdsk...
+...ksddkksddk...
+
+@down_2 = down_0
+@down_3 = down_1
+@up_0 = down_0
+@up_1 = down_1
+@up_2 = down_0
+@up_3 = down_1
+@left_0 = down_0
+@left_1 = down_1
+@left_2 = down_0
+@left_3 = down_1
+@right_0 = down_0
+@right_1 = down_1
+@right_2 = down_0
+@right_3 = down_1

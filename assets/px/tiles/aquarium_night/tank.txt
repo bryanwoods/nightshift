@@ -1,0 +1,21 @@
+# tank 16x16
+# A glowing fish tank with kelp, sand and little fish.
+# rules: viewpoint, walls, warm
+
+@tile
+kkkkkkkkkkkkkkkk
+kxxxuuuuxxxuuuuk
+kmmuuuuuuuuuuuuk
+kqqqqmqqqqqqqxqk
+kqqqmekkqqqqqqqk
+kqqmemekqqqqxqqk
+kqmqkekkqqqqqqqk
+ksssssssskqqkusk
+kssssssssqkqxssk
+kssvssssskqqkssk
+ksvwsvklksswsvsk
+kssvwslllkssvwsk
+kdvdwvkykddvdvdk
+kyyoyyoyyoyyoyyk
+ssssssssssssssss
+dddddddddddddddd

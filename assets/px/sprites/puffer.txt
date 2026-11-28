@@ -1,0 +1,12 @@
+# puffer 11x8
+# A pufferfish, small and calm, with a speckled back.
+
+@sprite
+...kkkkk...
+..klllllkk.
+.klmllolyyk
+kxlmkllyyyk
+klllllyyyok
+klmlllyyyok
+.kllyyyyok.
+..kkkkkkk..

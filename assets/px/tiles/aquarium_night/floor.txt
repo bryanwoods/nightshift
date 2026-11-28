@@ -1,0 +1,21 @@
+# floor 16x16
+# Blue tiles with rippling light from the tanks on them.
+# rules: viewpoint
+
+@tile
+squqsssdsssssssd
+sssssssduqsssssd
+sssssssduqsssssd
+qssssssdssssquud
+ussssssdssssquud
+ssssqqsdsssssssd
+ssssuuqdsssssssd
+dddddddddddddddd
+sssssssdsquusssd
+sssssssdssqqsssd
+suuqsssdsssssssd
+suuqsssdsssssssd
+ssssssqdussssssd
+ssssssqdussssssd
+sssssssdssssquqd
+dddddddddddddddd

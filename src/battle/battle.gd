@@ -55,6 +55,9 @@ var _bubble_t: float = -1.0
 var _bubble_pitch: float = 1.0
 var _bubble_seen: int = 0
 var _items: Array[String] = []
+## Plushes the fight still has to spend: hits the stars will stop, sleeps the clouds will catch.
+var _star_shield: int = 0
+var _cloud_save: int = 0
 var _item_cursor: int = -1
 
 var _root: Control
@@ -103,11 +106,17 @@ func start(id: String) -> void:
 	patience = patience_max
 	awake_max = int(Game.tuning.get("awake_start", 20)) + (Game.shift_level() - 1) * int(Game.tuning.get("level_awake", 4))
 	awake_max += int(_pajamas().get("awake_bonus", 0))
+	awake_max += 3 * Game.items.count("plush_moth")
+	for pet: String in ["goldfish", "shark", "turtle", "axolotl"]:
+		if Game.has_flag("pet_" + pet):
+			awake_max += 2
+	_star_shield = Game.items.count("plush_star")
 	awake = awake_max
 	var dflt: Array = Game.tuning.get("arena_default", [120, 80])
 	base_arena = Pattern.arena_for(worker, Vector2(float(dflt[0]), float(dflt[1])))
 	_idle_frames = int(worker.get("idle_frames", 2))
-	Game.rewind_charges = int(Game.tuning.get("rewind_charges", 3))
+	Game.rewind_charges = int(Game.tuning.get("rewind_charges", 3)) + Game.items.count("plush_cat")
+	_cloud_save = Game.items.count("plush_cloud")
 	Game.charges_changed.emit()
 	_build()
 	DialogueRunner.textbox.inset = BAND_X - 4.0
@@ -332,6 +341,8 @@ func _hustle() -> bool:
 	_arena.hustle_t = 0.0
 	_input_at = Time.get_ticks_msec() + 120
 	var dmg: int = await _hustle_done
+	if dmg > 0:
+		dmg += 2 * Game.items.count("plush_wick")
 	(_stats["hustle"] as Array).append(dmg)
 	_hustle_on = false
 	_arena.hustle_t = -1.0
@@ -488,6 +499,7 @@ func _dodge_phase() -> void:
 	_pattern.fight_round = pattern_index - 1
 	_arena.pattern = _pattern
 	_arena.lit = _lit
+	_arena.neon = _pajamas().get("effect") == "neon"
 	_arena.token = _pattern.token_start()
 	_arena.token_tint = Game.color(str(_pajamas()["token"])) if _pajamas().has("token") else Color.WHITE
 	_time_scale = 1.0
@@ -495,6 +507,9 @@ func _dodge_phase() -> void:
 		_show_prompt(Game.text(str(_pattern.params["prompt"])), 1.5)
 	else:
 		_pajama_turn()
+	if Game.items.has("plush_frog") and awake < awake_max:
+		awake = mini(awake_max, awake + Game.items.count("plush_frog"))
+		_refresh_meters()
 	_arena.token_visible = true
 	_invuln = 0.0
 	_since_hit = 99.0
@@ -556,12 +571,19 @@ func _take_hit(dmg: int) -> void:
 		_stats["blocked"] += 1
 		_show_prompt(Game.text("wick_blocked"), 1.0)
 		return
+	if _star_shield > 0:
+		_star_shield -= 1
+		_invuln = invuln
+		AudioBus.sfx("chime")
+		_show_prompt(Game.text("plush_star"), 1.0)
+		return
 	match str(_pajamas().get("effect", "")):
-		"lucky":
-			if randf() < 0.25:
+		"lucky", "neon":
+			var neon: bool = _pajamas().get("effect") == "neon"
+			if randf() < (0.5 if neon else 0.25):
 				_invuln = invuln
 				AudioBus.sfx("chime")
-				_show_prompt(Game.text("pj_lucky"), 1.0)
+				_show_prompt(Game.text("pj_neon" if neon else "pj_lucky"), 1.0)
 				return
 		"cushion":
 			if randf() < 0.35:
@@ -569,6 +591,12 @@ func _take_hit(dmg: int) -> void:
 				_show_prompt(Game.text("pj_cushion"), 1.0)
 	if _stall:
 		dmg = ceili(dmg / 2.0)
+	if Game.items.has("plush_blob"):
+		dmg = maxi(1, dmg - Game.items.count("plush_blob"))
+	if _cloud_save > 0 and awake - dmg <= 0:
+		_cloud_save -= 1
+		dmg = awake - 1
+		_show_prompt(Game.text("plush_cloud"), 1.5)
 	awake = maxi(0, awake - dmg)
 	_stats["hits"] += 1
 	_stats["damage"] += dmg

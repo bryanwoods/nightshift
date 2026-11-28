@@ -1,21 +1,21 @@
 # wall_face 16x16
-# Pale green store wall with a stripe.
+# Mint store wall, lit from above, with a shaded green stripe and baseboard.
 # rules: viewpoint, walls
 
 @tile
-iiiiiiiiiiiiiiii
-iiiiiiiiiiiiiiii
-iiiuiiiiiiiiuiii
-iiiiiiiiiiiiiiii
 vvvvvvvvvvvvvvvv
+vvvvvvvvvvvvvvvv
+uuuuuuuuuuuuuuuu
+uiiiuiiiuiiiuiii
+iiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiii
+iiixiiiiiiixiiii
+iiiiiiiiiiiiiiii
+iiiiiiiiiiiiiiii
+xxxxxxxxxxxxxxxx
 wwwwwwwwwwwwwwww
-iiiiiiiiiiiiiiii
-iiiiiiuiiiiiiiii
-iiiiiiiiiiiiiiii
-iiiiiiiiiiiiiiui
-iiiiiiiiiiiiiiii
-iiiiiiiiiiiiiiii
-iiiiiiiiiiiiiiii
 vvvvvvvvvvvvvvvv
+iiiiiiiiiiiiiiii
+wwwwwwwwwwwwwwww
 vvvvvvvvvvvvvvvv
-kkkkkkkkkkkkkkkk
+nnnnnnnnnnnnnnnn

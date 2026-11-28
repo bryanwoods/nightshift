@@ -1,21 +1,21 @@
 # freezer 16x16
-# A humming freezer full of ice cream. Its light glows cold.
+# A humming freezer, painted: frosty glass with a shine streak and tubs of ice cream.
 # rules: viewpoint, walls, warm
 
 @tile
+xxxxxxxxxxxxxxxs
+xkkkkkkkkkkkkkks
+xxxxxxxxxxxxxxxs
+xxxxxxmxxxxxxxxs
+xuumFmumyuuxuuus
+xuuumuuuluuiwuus
+xuumuuuuuumuuuus
+xqmqqqqqqmqqqqqs
+xqqqqqqqqqqqqqqs
+xkkkkkkkkkkkkkks
+xmmmmmmmmmmmmmss
+xmfffffmmfffffss
+xmfllfffffffffss
+xmssssssssssssss
+kddddddddddddddk
 kkkkkkkkkkkkkkkk
-kssssssssssssssk
-ksuuuuuuuuuuuusk
-ksummxxuFFuqqusk
-ksumxxuuFFuqqusk
-ksuuuuuuuuuuuusk
-ksuFFuxxuuqquusk
-ksuFFuxxmmqquusk
-ksuuuuuuuuuuuusk
-kssssssssssssssk
-ksfffffffffffffk
-ksffllfffffffffk
-ksffmmfffffffffk
-kssssssssssssssk
-kkkkkkkkkkkkkkkk
-kdddddddddddddkk

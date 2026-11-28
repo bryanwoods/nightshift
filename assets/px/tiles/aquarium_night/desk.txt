@@ -1,0 +1,21 @@
+# desk 16x16
+# The adoption desk, with a lamp and a little sign: ADOPT A FRIEND.
+# rules: viewpoint, walls, warm
+
+@tile
+squqkksdsssssssd
+ssskmmkdukkkkksd
+ssklmmlkukmmmksd
+qsskllkdskmhmkud
+ussskksdskkkkkud
+kkkkkkkkkkkkkkkk
+yyyyyyyyyyyyyyyy
+oooooooooooooooo
+jjjjjjjjjjjjjjjj
+jDDDDDDDDDDDDDDj
+jDDkqqkDDkllkDDj
+jDDkqxkDDkyykDDj
+jDDDDDDDDDDDDDDj
+jDDDDDDDDDDDDDDj
+jjjjjjjjjjjjjjjj
+kkkkkkkkkkkkkkkk

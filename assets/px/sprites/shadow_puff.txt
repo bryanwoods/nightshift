@@ -1,0 +1,12 @@
+# shadow_puff 8x8
+# A shadow puff from Moth Maze, chasing in straight lines.
+
+@sprite
+..kkkk..
+.kppppk.
+kpmkpmkk
+kpkkpkkk
+kppppppk
+kppppppk
+kpkppkpk
+.k.kk.k.

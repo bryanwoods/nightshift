@@ -1,6 +1,21 @@
 {
   "id": "home",
   "dialogues": {
+    "house_cat_pet": {
+      "todo": "TODO(Tadzio): what is the cat's name?",
+      "seen_variant": "house_cat_pet_2",
+      "lines": [
+        { "text": "Your cat, a big fluffy British Longhair, blinks at you very slowly." },
+        { "text": "In cat, that means I love you." }
+      ]
+    },
+    "house_cat_pet_2": {
+      "seen_variant": "house_cat_pet_3",
+      "lines": [ { "text": "You pet her soft grey fur. She purrs like a tiny engine." } ]
+    },
+    "house_cat_pet_3": {
+      "lines": [ { "text": "She rolls over to show you her fluffy tummy. It is a trap. You know it is a trap. You pet it anyway." } ]
+    },
     "bedroom_wake": {
       "seen_variant": "bedroom_wake_again",
       "lines": [

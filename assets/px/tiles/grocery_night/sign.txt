@@ -1,21 +1,21 @@
 # sign 16x16
-# A lit sign on the wall: a carrot and an apple.
+# A glowing sign: a painted carrot and a shiny apple.
 # rules: viewpoint, walls, warm
 
 @tile
-iiiiiiiiiiiiiiii
-ikkkkkkkkkkkkkki
-ikmmmmmmmmmmmmki
-ikmlllmmmhhmmmki
-ikmmellmmhhhmmki
-ikmmmeemhhhhmmki
-ikmmmmemmhhmmmki
-ikmmmmmmmmmmmmki
-ikkkkkkkkkkkkkki
-iiiiiiiiiiiiiiui
-iiiiiiiiiiiiiiii
-iiiiiiiiiiiiiiii
-iiiiiiiiiiiiiiii
 vvvvvvvvvvvvvvvv
+vkkkkkkkkkkkkkkv
+ukiwmmmmmmmmmmku
+ukmllmmmmFwhmmki
+ikmmelmmFmhhhmki
+ikmmmeemFhhhhmki
+ikmmmmCmhhhhDmki
+ikmmmmmmmhDDmmki
+ikmmmmmmmmmmmmki
+xkkkkkkkkkkkkkkx
+wwwwwwwwwwwwwwww
 vvvvvvvvvvvvvvvv
-kkkkkkkkkkkkkkkk
+iiiiiiiiiiiiiiii
+wwwwwwwwwwwwwwww
+vvvvvvvvvvvvvvvv
+nnnnnnnnnnnnnnnn

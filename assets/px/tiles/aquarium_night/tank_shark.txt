@@ -1,0 +1,21 @@
+# tank_shark 16x16
+# A big tank. A shark glides past the glass.
+# rules: viewpoint, walls, warm
+
+@tile
+kkkkkkkkkkkkkkkk
+kxxxuuuuxxxuuuuk
+kmmuuuuuuuuuuuuk
+kqqqqqqqqqqqqxqk
+kqqqqqkkqqqqqqqk
+kqkkkkffkkkkxqqk
+kqkffffffffffkqk
+ksskmmmmmmmmkusk
+kssskkkkkkkksssk
+kssvssssssklkssk
+ksvwsvsssslllksk
+kssvwssssskykwsk
+kdvdwvdddddvdvdk
+kyyoyyoyyoyyoyyk
+ssssssssssssssss
+dddddddddddddddd

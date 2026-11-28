@@ -1,0 +1,39 @@
+{
+  "id": "aquarium",
+  "todo": "TODO(Tadzio): what else lives in the aquarium?",
+  "tileset": "aquarium_night",
+  "legend": {
+    "#": "wall", "=": "wall_face", "T": "tank", "S": "tank_shark", ".": "floor", "k": "kelp", "c": "coral",
+    "A": "desk", "D": "door"
+  },
+  "layout": [
+    "################",
+    "#=TTT=SSSS=TTT=#",
+    "#..............#",
+    "#k............c#",
+    "#......AA......#",
+    "#c............k#",
+    "#..............#",
+    "#k............c#",
+    "#######D########"
+  ],
+  "spawns": { "default": [7, 7, "up"], "square": [7, 7, "up"] },
+  "companion": true,
+  "entities": [
+    { "type": "door", "x": 7, "y": 8, "to": "square", "spawn": "aquarium", "minutes": 1 },
+    { "type": "encounter", "worker": "diver", "x": 11, "y": 3, "facing": "left", "respawn": "nightly", "radius": 2,
+      "approach": "diver_approach", "approach_enemy": "diver_approach_angry", "chat": "diver_chat" },
+    { "type": "inspect", "x": 2, "y": 1, "w": 3, "dialogue": "aquarium_tank" },
+    { "type": "inspect", "x": 11, "y": 1, "w": 3, "dialogue": "aquarium_tank" },
+    { "type": "inspect", "x": 6, "y": 1, "w": 4, "dialogue": "aquarium_shark_tank" },
+    { "type": "inspect", "x": 7, "y": 4, "w": 2, "dialogue": "adopt_desk" }
+  ],
+  "lights": [
+    { "id": "aquarium_left", "x": 3, "y": 2, "radius": 56, "color": "aqua", "energy": 0.8, "on": true },
+    { "id": "aquarium_mid", "x": 8, "y": 2, "radius": 60, "color": "seafoam", "energy": 0.7, "on": true },
+    { "id": "aquarium_right", "x": 12, "y": 2, "radius": 56, "color": "aqua", "energy": 0.8, "on": true },
+    { "id": "aquarium_desk", "x": 7, "y": 4, "radius": 30, "color": "lamp", "energy": 0.6, "on": true }
+  ],
+  "ambient": 0.9,
+  "music": "house_hum"
+}

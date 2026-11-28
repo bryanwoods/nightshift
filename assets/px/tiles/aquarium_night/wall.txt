@@ -1,0 +1,21 @@
+# wall 16x16
+# The aquarium's dark ceiling edge with an aqua trim.
+# rules: viewpoint, walls
+
+@tile
+kkkkkkkkkkkkkkkk
+ddnnnnnnnddnnnnn
+nnnnnnnddnnnnnnn
+nnnnnddnnnnnnndd
+nnnddnnnnnnnddnn
+nndnnnnnnnndnnnn
+dnnnnnnnndnnnnnn
+nnnnnnndnnnnnnnn
+nnnnnddnnnnnnndd
+nnnddnnnnnnnddnn
+nddnnnnnnnddnnnn
+dnnnnnnnddnnnnnn
+nnnnnnndnnnnnnnn
+qqqqqqqqqqqqqqqq
+uuuuuuuuuuuuuuuu
+kkkkkkkkkkkkkkkk

@@ -1,0 +1,13 @@
+# fish_clown_l 13x9
+# A clown fish swimming left.
+
+@sprite
+....kkk......
+...kelek..kk.
+..kemmmek.kek
+.keekmkeekeek
+kxeemmmeeeeek
+kemkmmmkeeek.
+.keemmmeekek.
+..kkeeekk.kk.
+....kkk......

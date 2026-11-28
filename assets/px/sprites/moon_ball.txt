@@ -1,0 +1,12 @@
+# moon_ball 8x8
+# A bouncing moon from Moon Bounce.
+
+@sprite
+..kkkk..
+.kmmmmk.
+kmxmmfmk
+kmmmmmfk
+kmfmmmfk
+kmmmmffk
+.kffffk.
+..kkkk..

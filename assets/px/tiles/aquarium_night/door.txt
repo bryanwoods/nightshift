@@ -1,0 +1,21 @@
+# door 16x16
+# The aquarium's glass doors, glowing blue from the tanks.
+# rules: viewpoint, walls, doors, warm
+
+@tile
+kkkkkkkkkkkkkkkk
+kssssssssssssssk
+ksqqqqqssqqqqqsk
+ksqqquqssqqquqsk
+ksqquqqssqquqqsk
+ksquqqqssquqqqsk
+ksuqqqqssuqqqqsk
+ksqqqqlsslqqqqsk
+ksqqqqlsslqqqqsk
+ksqqqqqssqqqqqsk
+ksqqqqqssqqqqqsk
+ksqqqqqssqqqqqsk
+ksqqqqqssqqqqqsk
+kssssssssssssssk
+kuuuuuuuuuuuuuuk
+kkkkkkkkkkkkkkkk

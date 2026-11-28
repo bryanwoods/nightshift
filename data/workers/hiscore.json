@@ -1,0 +1,36 @@
+{
+  "id": "hiscore",
+  "todo": "TODO(Tadzio): Hi-Score's look and lines are a first try. Rename it if you like.",
+  "name": "Hi-Score",
+  "music": "battle_loop",
+  "job": "Keeps the arcade open all night",
+  "sprite": "hiscore",
+  "idle_frames": 4,
+  "patience": 50,
+  "hours": 15,
+  "hit_damage": 3,
+  "patterns": [
+    { "type": "chase", "duration": 7, "count": 4, "speed": 34, "turn": 0.6, "sprite": "shadow_puff" },
+    { "type": "bouncers", "duration": 7, "count": 5, "speed": 55, "sprite": "moon_ball" },
+    { "type": "snake", "duration": 7, "step": 0.15, "cell": 8, "length": 4, "grow": 1.5 },
+    { "type": "stacker", "duration": 7, "count": 6, "height": 9, "speed": 110, "pancake": true, "color": "straw" },
+    { "type": "barcode", "duration": 7, "stripes": 7, "speed": 42, "gap": 26, "width": 10, "hedge": true, "color": "moss" }
+  ],
+  "task": {
+    "title": "Play every machine",
+    "steps": [
+      { "label": "Beat its high score", "line": "hiscore_help_1" },
+      { "label": "Feed it a coin", "line": "hiscore_help_2" },
+      { "label": "Say good game", "line": "hiscore_help_3" }
+    ]
+  },
+  "hustle_lines": ["hiscore_hustle", "hiscore_hustle_2", "hiscore_hustle_3", "hiscore_hustle_4"],
+  "dialogue": {
+    "intro": "hiscore_battle_intro",
+    "satisfied": "hiscore_satisfied",
+    "spared": "hiscore_spared"
+  },
+  "rewards": {
+    "satisfied": { "item": "golden_token" }
+  }
+}

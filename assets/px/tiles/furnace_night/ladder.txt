@@ -1,21 +1,21 @@
 # ladder 16x16
-# An iron ladder up to the alley. Moonlight leaks down from the hatch.
+# An iron ladder up to the alley, lit on its left rail. Moonlight leaks down from the hatch.
 # rules: viewpoint, walls, doors, warm
 
 @tile
-jjjkmmmmmmmmkjjj
-jjjkmmllllmmkjjj
-jjjksksssskskjjj
-jjjksffffffskjjj
-jjjksksssskskjjj
-jjjksjjjjjjskjjj
-jjjksksssskskjjj
-jjjksffffffskjjj
-jjjksksssskskjjj
-jjjksjjjjjjskjjj
-jjjksksssskskjjj
-jjjksffffffskjjj
-jjjksksssskskjjj
-jjjksjjjjjjskjjj
-DDDksDDDDDDskDDD
-kkkkkkkkkkkkkkkk
+kkkkfmmllmmdkkkk
+kooofmmmmmmdkooD
+kojjfnnnnnndkojD
+koDDfffffffdkoDD
+kkkkfdddddddkkkk
+oDkofnnnnnndoDkD
+oDkofffffffdjDkD
+oDkofdddddddDDkD
+kkkkfnnnnnndkkkk
+kooofffffffdDkoD
+kojjfdddddddDkoD
+koDDfnnnnnndDkoD
+kkkkfffffffdkkkk
+ooDkfdddddddooDD
+ojDkfnnnnnndjjDD
+oDDkfffffffdDDDD

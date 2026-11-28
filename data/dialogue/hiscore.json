@@ -1,0 +1,72 @@
+{
+  "id": "hiscore",
+  "todo": "TODO(Tadzio): every line here is a first try. Rewrite anything.",
+  "dialogues": {
+    "hiscore_approach": {
+      "lines": [
+        { "text": "One of the arcade machines steps off the carpet. It has little legs. Its screen blinks on." },
+        { "speaker": "hiscore", "text": "NEW PLAYER DETECTED. INSERT COIN. INSERT COIN.", "unless_flag": "many_gone" },
+        { "speaker": "hiscore", "text": "Nobody leaves the arcade until they beat my high score. NOBODY.", "unless_flag": "many_gone" },
+        { "speaker": "hiscore", "text": "ERROR. ERROR. Your score is... too high. GAME OVER for you.", "if_flag": "many_gone" }
+      ]
+    },
+    "hiscore_approach_angry": {
+      "lines": [ { "speaker": "hiscore", "text": "CONTINUE? 10... 9... You came back. Good." } ]
+    },
+    "hiscore_battle_intro": {
+      "lines": [ { "speaker": "hiscore", "text": "PLAYER TWO HAS ENTERED THE GAME!" } ]
+    },
+    "hiscore_help_1": {
+      "lines": [
+        { "text": "You look at Hi-Score's screen. The top score says HI-SCORE, 999,999." },
+        { "speaker": "tadzio", "text": "That's your own name." },
+        { "speaker": "hiscore", "text": "...Nobody else ever got on the board." }
+      ]
+    },
+    "hiscore_help_2": {
+      "lines": [ { "text": "You put a coin in Hi-Score's slot. Its marquee lights up all the way. It does a little dance." } ]
+    },
+    "hiscore_help_3": {
+      "lines": [
+        { "speaker": "tadzio", "text": "Good game." },
+        { "speaker": "hiscore", "text": "G... G... GOOD GAME. Nobody ever said that to me before." }
+      ]
+    },
+    "hiscore_hustle": {
+      "lines": [ { "speaker": "hiscore", "text": "NO BUTTON MASHING!" } ]
+    },
+    "hiscore_hustle_2": {
+      "lines": [ { "speaker": "hiscore", "text": "Stop shaking the machine! TILT! TILT!" } ]
+    },
+    "hiscore_hustle_3": {
+      "lines": [ { "speaker": "hiscore", "text": "My joystick! You bent my joystick!" } ]
+    },
+    "hiscore_hustle_4": {
+      "lines": [ { "speaker": "hiscore", "text": "LOW BATTERY. LOW... BATTERY..." } ]
+    },
+    "hiscore_satisfied": {
+      "lines": [
+        { "speaker": "hiscore", "text": "NEW HIGH SCORE! Enter your initials: T... A... D." },
+        { "speaker": "hiscore", "text": "Take this golden token. It's worth a lot of tickets." },
+        { "text": "You got a golden token." }
+      ]
+    },
+    "hiscore_spared": {
+      "lines": [
+        { "speaker": "hiscore", "text": "GAME OVER. Insert coin to... no. Forget it." },
+        { "text": "Hi-Score walks back to its spot and turns its screen off." }
+      ]
+    },
+    "hiscore_chat": {
+      "lines": [ { "speaker": "hiscore", "text": "T-A-D is still number one. I check every night." } ]
+    },
+    "hiscore_token": {
+      "lines": [
+        { "text": "You give the prize counter your golden token. It drops into a slot with a big CLUNK." },
+        { "cmd": "take_item", "item": "golden_token" },
+        { "cmd": "tickets", "add": 50 },
+        { "text": "50 tickets come rolling out!" }
+      ]
+    }
+  }
+}

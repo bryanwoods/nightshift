@@ -1,0 +1,15 @@
+# puffer_big 11x11
+# A pufferfish all puffed up, spikes out.
+
+@sprite
+k....k....k
+.k..klk..k.
+..kkllykk..
+.klxllllyk.
+kllmkllyyyk
+kkllllyoyyk
+klmllllyyok
+.kllyyyyok.
+..kkyyokk..
+.k..kok..k.
+k....k....k

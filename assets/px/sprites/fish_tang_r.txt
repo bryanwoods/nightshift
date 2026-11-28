@@ -1,0 +1,13 @@
+# fish_tang_r 13x9
+# A tang fish swimming right.
+
+@sprite
+.....kkkk....
+.k..kqqqqk...
+lk.kqqkkquk..
+llkqqkqqkquk.
+kylqqkqqqqqxk
+llkqqqqkqqqk.
+lk.kqqqqqqk..
+k...kkqqkk...
+......kk.....

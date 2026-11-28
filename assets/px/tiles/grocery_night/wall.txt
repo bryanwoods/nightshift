@@ -1,21 +1,21 @@
 # wall 16x16
-# The grocery store's ceiling edge.
+# The store's ceiling edge, painted: a lit green trim under the dark.
 # rules: viewpoint, walls
 
 @tile
 kkkkkkkkkkkkkkkk
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
-nnnnnnnnnnnnnnnn
+nnnnnnnnndnnnnnn
+nnnnnnndnnnnnnnn
+nnnnndnnnnnnnnnn
+nnndnnnnnnnnnndn
+ndnnnnnnnnnndnnn
+nnnnnnnnnndnnnnn
+nnnnnnnndnnnnnnn
+nnnnnndnnnnnnnnn
+nnnndnnnnnnnnnnd
+nndnnnnnnnnnndnn
+dnnnnnnnnnndnnnn
 vvvvvvvvvvvvvvvv
 wwwwwwwwwwwwwwww
+iiiiiiiiiiiiiiii
 kkkkkkkkkkkkkkkk

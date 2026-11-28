@@ -8,6 +8,7 @@
         { "cmd": "face", "entity": "player", "dir": "up" },
         { "text": "The big clock says 2:00." },
         { "cmd": "if_flag", "flag": "all_gone", "goto": "square_wick" },
+        { "cmd": "goto", "goto": "square_angel", "if_pacifist": true, "if_flag": "wick_joined", "unless_flag": "angel_tucked" },
         { "speaker": "wick", "text": "That's... not right. That clock is never wrong. It's THE clock.", "unless_flag": "many_gone" },
         { "speaker": "wick", "portrait": "wick_sad", "text": "..." },
         { "cmd": "music", "track": "curfew_theme" },
@@ -61,6 +62,38 @@
         { "cmd": "wait", "seconds": 1.5 },
         { "cmd": "clock_set", "minute": 60 }
       ]
+    },
+    "square_angel": {
+      "todo": "TODO(Tadzio): Angel Wick's lines are a first try. Rewrite anything.",
+      "lines": [
+        { "speaker": "wick", "text": "Tadzio... it's 2:00. Curfew will be here any minute." },
+        { "speaker": "wick", "portrait": "wick_happy", "text": "But you never clocked anybody out. Not one. Everybody in town is still awake and safe." },
+        { "speaker": "wick", "portrait": "wick_happy", "text": "Curfew can sleep in tonight. I'll do it." },
+        { "cmd": "music", "track": "none" },
+        { "text": "Wick's little flame grows warm and gold. Then brighter. Then white." },
+        { "cmd": "sfx", "name": "chime" },
+        { "cmd": "shake", "strength": 1, "seconds": 0.6 },
+        { "cmd": "clear_flag", "flag": "wick_joined" },
+        { "cmd": "set_flag", "flag": "tonight_angel_here" },
+        { "cmd": "move", "entity": "wick_angel", "dx": 0, "dy": 1, "speed": 10, "enter": true },
+        { "text": "Wick floats in the air with soft white wings and a golden halo." },
+        { "speaker": "tadzio", "text": "Wick... you have wings!" },
+        { "speaker": "wick", "portrait": "wick_angel", "text": "I know! And a halo. It keeps slipping." },
+        { "speaker": "wick", "portrait": "wick_angel", "text": "Nobody had to be scared of the night. So I don't have to be a little flame anymore." },
+        { "cmd": "music", "track": "curfew_theme" },
+        { "speaker": "wick", "portrait": "wick_angel", "text": "Now close your eyes. I'll tuck you in." },
+        { "text": "Wick wraps you in a blanket made of warm light. It smells like candles and cocoa." },
+        { "speaker": "tadzio", "text": "...Goodnight, Wick." },
+        { "speaker": "wick", "portrait": "wick_angel", "text": "Goodnight, Tadzio. Everyone's safe. You did that." },
+        { "cmd": "set_flag", "flag": "angel_tucked" },
+        { "cmd": "wait", "seconds": 1.0 },
+        { "cmd": "sfx", "name": "tick" },
+        { "text": "Up on the tower, the big clock ticks. Once. Softly." },
+        { "cmd": "clock_set", "minute": 60 }
+      ]
+    },
+    "wick_angel_chat": {
+      "lines": [ { "speaker": "wick", "portrait": "wick_angel", "text": "Shh. Almost bedtime." } ]
     },
     "square_end_help": {
       "lines": [

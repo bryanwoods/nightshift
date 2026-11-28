@@ -1,70 +1,36 @@
 {
   "id": "arcade",
   "dialogues": {
-    "arcade_maze": {
-      "lines": [
-        { "text": "MOTH MAZE. The moth on the marquee is wearing a tiny crown.", "choices": [{ "text": "Play", "goto": "arcade_maze_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_maze_play": { "lines": [{ "cmd": "arcade", "game": "maze" }] },
-    "arcade_hop": {
-      "lines": [
-        { "text": "PUDDLE HOP. Someone scratched TOP SCORE into the side.", "choices": [{ "text": "Play", "goto": "arcade_hop_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_hop_play": { "lines": [{ "cmd": "arcade", "game": "hop" }] },
-    "arcade_catch": {
-      "lines": [
-        { "text": "STAR CATCH. Its screen glows like a jar of fireflies.", "choices": [{ "text": "Play", "goto": "arcade_catch_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_catch_play": { "lines": [{ "cmd": "arcade", "game": "catch" }] },
-    "arcade_cat": {
-      "lines": [
-        { "text": "LONG CAT. A real cat sleeps on top of it. It does not move.", "choices": [{ "text": "Play", "goto": "arcade_cat_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_cat_play": { "lines": [{ "cmd": "arcade", "game": "cat" }] },
-    "arcade_moon": {
-      "lines": [
-        { "text": "MOON BOUNCE. The pillow on the screen looks very soft.", "choices": [{ "text": "Play", "goto": "arcade_moon_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_moon_play": { "lines": [{ "cmd": "arcade", "game": "moon" }] },
-    "arcade_stack": {
-      "lines": [
-        { "text": "PANCAKE STACK. It smells a little like syrup.", "choices": [{ "text": "Play", "goto": "arcade_stack_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_stack_play": { "lines": [{ "cmd": "arcade", "game": "stack" }] },
-    "arcade_lamps": {
-      "lines": [
-        { "text": "LAMP LIGHTER. Its sign never flickers.", "choices": [{ "text": "Play", "goto": "arcade_lamps_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_lamps_play": { "lines": [{ "cmd": "arcade", "game": "lamps" }] },
-    "arcade_flap": {
-      "lines": [
-        { "text": "FIREFLY FLAP. Real fireflies circle it.", "choices": [{ "text": "Play", "goto": "arcade_flap_play" }, { "text": "Not now" }] }
-      ]
-    },
-    "arcade_flap_play": { "lines": [{ "cmd": "arcade", "game": "flap" }] },
-    "arcade_counter": {
-      "lines": [
-        { "text": "The prize counter. Jars of candy, a rubber duck, and a plush moth with a crown." },
-        { "text": "Nobody is behind it. A sign says: PRIZES COMING SOON." }
-      ]
-    },
-    "arcade_claw": {
-      "lines": [
-        { "text": "A claw machine full of plush toys. The claw looks a little weak." },
-        { "text": "Nobody has ever won anything from it. You can tell." }
-      ]
-    },
-    "arcade_neon": {
-      "lines": [
-        { "text": "A neon moon. It hums one low note, all night long." }
-      ]
-    }
+    "arcade_maze": {"lines": [{"text": "MOTH MAZE. The moth on the marquee is wearing a tiny crown.", "choices": [{"text": "Play", "goto": "arcade_maze_play"}, {"text": "Not now"}]}]},
+    "arcade_maze_play": {"lines": [{"cmd": "arcade", "game": "maze"}]},
+    "arcade_hop": {"lines": [{"text": "PUDDLE HOP. Someone scratched TOP SCORE into the side.", "choices": [{"text": "Play", "goto": "arcade_hop_play"}, {"text": "Not now"}]}]},
+    "arcade_hop_play": {"lines": [{"cmd": "arcade", "game": "hop"}]},
+    "arcade_catch": {"lines": [{"text": "STAR CATCH. Its screen glows like a jar of fireflies.", "choices": [{"text": "Play", "goto": "arcade_catch_play"}, {"text": "Not now"}]}]},
+    "arcade_catch_play": {"lines": [{"cmd": "arcade", "game": "catch"}]},
+    "arcade_cat": {"lines": [{"text": "LONG CAT. A real cat sleeps on top of it. It does not move.", "choices": [{"text": "Play", "goto": "arcade_cat_play"}, {"text": "Not now"}]}]},
+    "arcade_cat_play": {"lines": [{"cmd": "arcade", "game": "cat"}]},
+    "arcade_moon": {"lines": [{"text": "MOON BOUNCE. The pillow on the screen looks very soft.", "choices": [{"text": "Play", "goto": "arcade_moon_play"}, {"text": "Not now"}]}]},
+    "arcade_moon_play": {"lines": [{"cmd": "arcade", "game": "moon"}]},
+    "arcade_stack": {"lines": [{"text": "PANCAKE STACK. It smells a little like syrup.", "choices": [{"text": "Play", "goto": "arcade_stack_play"}, {"text": "Not now"}]}]},
+    "arcade_stack_play": {"lines": [{"cmd": "arcade", "game": "stack"}]},
+    "arcade_lamps": {"lines": [{"text": "LAMP LIGHTER. Its sign never flickers.", "choices": [{"text": "Play", "goto": "arcade_lamps_play"}, {"text": "Not now"}]}]},
+    "arcade_lamps_play": {"lines": [{"cmd": "arcade", "game": "lamps"}]},
+    "arcade_flap": {"lines": [{"text": "FIREFLY FLAP. Real fireflies circle it.", "choices": [{"text": "Play", "goto": "arcade_flap_play"}, {"text": "Not now"}]}]},
+    "arcade_flap_play": {"lines": [{"cmd": "arcade", "game": "flap"}]},
+    "arcade_counter": {"lines": [{"text": "The prize counter. A sign says: TRADE TICKETS HERE. You have {tickets} tickets.", "choices": [{"text": "Trade the golden token", "if_item": "golden_token", "goto": "hiscore_token"}, {"text": "Candy rope (10 tickets)", "if_tickets": 10, "unless_item": "candy_rope", "goto": "prize_candy"}, {"text": "Candy rope (10 tickets)", "unless_tickets": 10, "unless_item": "candy_rope", "goto": "prize_candy_short"}, {"text": "Fizzy soda (20 tickets)", "if_tickets": 20, "unless_item": "fizzy_soda", "goto": "prize_soda"}, {"text": "Fizzy soda (20 tickets)", "unless_tickets": 20, "unless_item": "fizzy_soda", "goto": "prize_soda_short"}, {"text": "Mega soda (45 tickets)", "if_tickets": 45, "unless_item": "mega_soda", "goto": "prize_mega"}, {"text": "Mega soda (45 tickets)", "unless_tickets": 45, "unless_item": "mega_soda", "goto": "prize_mega_short"}, {"text": "Plush moth (35 tickets)", "if_tickets": 35, "goto": "prize_moth"}, {"text": "Plush moth (35 tickets)", "unless_tickets": 35, "goto": "prize_moth_short"}, {"text": "Neon pajamas (150 tickets)", "if_tickets": 150, "unless_item": "pj_neon", "goto": "prize_neon"}, {"text": "Neon pajamas (150 tickets)", "unless_tickets": 150, "unless_item": "pj_neon", "goto": "prize_neon_short"}, {"text": "What can I get?", "goto": "prize_list"}, {"text": "Just looking."}]}]},
+    "arcade_claw": {"lines": [{"text": "A claw machine full of plush toys. 5 tickets a try. You have {tickets} tickets.", "choices": [{"text": "Play (5 tickets)", "if_tickets": 5, "goto": "arcade_claw_play"}, {"text": "Not now"}]}, {"text": "You need 5 tickets. Play the other machines to win some.", "unless_tickets": 5}]},
+    "arcade_neon": {"lines": [{"text": "A neon moon. It hums one low note, all night long."}]},
+    "prize_list": {"lines": [{"text": "Candy rope: 10. Fizzy soda: 20. Mega soda: 45. Plush moth: 35. Neon pajamas: 150."}, {"text": "Plushes are lucky charms. Carry one and it helps you in every fight. Two of the same plush work twice as hard."}, {"text": "Play the machines to win tickets. The better you do, the more you get."}]},
+    "prize_candy": {"lines": [{"cmd": "tickets", "add": -10, "prize": "candy_rope"}, {"cmd": "sfx", "name": "a_coin"}, {"text": "You trade 10 tickets for a candy rope. It's very long."}]},
+    "prize_soda": {"lines": [{"cmd": "tickets", "add": -20, "prize": "fizzy_soda"}, {"cmd": "sfx", "name": "a_coin"}, {"text": "You trade 20 tickets for a fizzy soda. It fizzes at you."}]},
+    "prize_moth": {"lines": [{"cmd": "tickets", "add": -35, "prize": "plush_moth"}, {"cmd": "sfx", "name": "a_coin"}, {"text": "You trade 35 tickets for the plush moth with the tiny crown. Carry it and you get +3 Awake in every fight."}]},
+    "prize_neon": {"lines": [{"cmd": "tickets", "add": -150, "prize": "pj_neon"}, {"cmd": "sfx", "name": "a_coin"}, {"text": "You trade 150 tickets for the neon pajamas. They glow a little in the dark. Try them on at the wardrobe in No Job's shop."}]},
+    "arcade_claw_play": {"lines": [{"cmd": "tickets", "add": -5}, {"cmd": "arcade", "game": "claw"}]},
+    "prize_candy_short": {"lines": [{"text": "The candy rope costs 10 tickets. You have {tickets}. Play the machines to win more!"}]},
+    "prize_soda_short": {"lines": [{"text": "The fizzy soda costs 20 tickets. You have {tickets}. Play the machines to win more!"}]},
+    "prize_moth_short": {"lines": [{"text": "The plush moth costs 35 tickets. You have {tickets}. Play the machines to win more!"}]},
+    "prize_neon_short": {"lines": [{"text": "The neon pajamas cost 150 tickets. You have {tickets}. Play the machines to win more!"}]},
+    "prize_mega": {"lines": [{"cmd": "tickets", "add": -45, "prize": "mega_soda"}, {"cmd": "sfx", "name": "a_coin"}, {"text": "You trade 45 tickets for a mega soda. The can is as big as your head."}]},
+    "prize_mega_short": {"lines": [{"text": "The mega soda costs 45 tickets. You have {tickets}. Play the machines to win more!"}]}
   }
 }

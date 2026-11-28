@@ -4,11 +4,11 @@
   "legend": {
     "R": "roof", "H": "house_wall", "S": "shop_wall", "w": "house_window", "o": "shop_window",
     "t": "tower", "f": "tower_face", ".": "cobble", "F": "fountain", "b": "bench", "L": "lamp_post",
-    "h": "hedge", "p": "flowerbed", "e": "sidewalk"
+    "h": "hedge", "p": "flowerbed", "e": "sidewalk", "Q": "aquarium_door"
   },
   "layout": [
     "RRRRRRRRtttRRRRRRRRR",
-    "HwHHoSSStttSSSoHHwHH",
+    "HwHHoSSStttSSSQHHwHH",
     "eeeeeeeetfteeeeeeeee",
     "eL................Le",
     "e..................e",
@@ -20,10 +20,12 @@
     "eeeeeeeeeeeeeeeeeeee",
     "hhhhhhhhhhhhhhhhhhhh"
   ],
-  "spawns": { "default": [1, 6, "right"], "west": [1, 6, "right"] },
+  "spawns": { "default": [1, 6, "right"], "west": [1, 6, "right"], "aquarium": [14, 2, "down"] },
   "entities": [
     { "type": "door", "x": 0, "y": 3, "h": 7, "to": "depot_interior", "spawn": "east", "minutes": 3 },
+    { "type": "door", "x": 14, "y": 1, "to": "aquarium", "spawn": "square", "minutes": 1 },
     { "type": "trigger", "x": 3, "y": 3, "h": 8, "once": true, "flag": "tonight_curfew_seen", "dialogue": "square_curfew", "unless_gone": "curfew" },
+    { "type": "npc", "id": "wick_angel", "sprite": "wick_angel", "x": 5, "y": 5, "facing": "left", "dialogue": "wick_angel_chat", "if_flag": "tonight_angel_here" },
     { "type": "npc", "id": "curfew", "sprite": "curfew", "x": 17, "y": 6, "facing": "left", "idle_frames": 2, "dialogue": "curfew_after", "if_flag": "tonight_curfew_here", "unless_flag": "enemy_curfew", "unless_gone": "curfew" },
     { "type": "inspect", "x": 9, "y": 2, "dialogue": "square_clock" },
     { "type": "inspect", "x": 8, "y": 2, "dialogue": "square_clock" },

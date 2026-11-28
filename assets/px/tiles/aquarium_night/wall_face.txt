@@ -1,0 +1,21 @@
+# wall_face 16x16
+# Deep blue wall with wavy light from the tanks dancing on it.
+# rules: viewpoint, walls
+
+@tile
+ddssdddddddddnnn
+ddddddddsssddddd
+ddddnndddssddddd
+dddnnnndddddddds
+sdddnnddddddddds
+ssddddddddnnnddd
+sdddddddddnnnddd
+ddddddssdddddddd
+ddndddssdddddddd
+dnnndddddddddssd
+dnnndddddddddssd
+ddddddddnnnddddd
+ddddddddnnnddddd
+nnnnnnnnnnnnnnnn
+nnnnnnnnnnnnnnnn
+kkkkkkkkkkkkkkkk

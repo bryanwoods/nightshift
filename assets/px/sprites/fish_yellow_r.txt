@@ -1,0 +1,13 @@
+# fish_yellow_r 13x9
+# A yellow fish swimming right.
+
+@sprite
+.......kk....
+.k...klllk...
+.yk.kllyllk..
+.yykllyllxlk.
+.kyyllyllkmlk
+.yykllyllllk.
+.yk.kllyllk..
+.k...kkkkk...
+.............

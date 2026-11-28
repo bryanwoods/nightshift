@@ -1,21 +1,21 @@
 # stone 16x16
-# Warm stone floor, cracked, with a little red glow in the cracks.
+# Big dark flagstones, lit on their top edges, with red glowing in the cracks.
 # rules: viewpoint
 
 @tile
-DDDDDDjDDDDDDDDD
-DjjjjDjDjjjjjjDD
-DjjjjjDjjjjjjjjD
-DjjjjjjDjjjjjjjD
-jDjjjjjjDDjjjjDj
-jjDDjjjjjjDDDDjj
-jjjjDjjjjjjjjjjj
-jjjjjDDDjjjjjjjj
-DDjjjjjjDjjjjjDD
-jjDDjjjjjCjjjDjj
-jjjjDDjjjjCDDjjj
-jjjjjjDjjjjjjjjj
-DjjjjjjDjjjjjjjD
-jDjjjjjjDjjjjjDj
-jjDjjjjjjDDDDDjj
-jjjDDDDDDjjjjjjj
+ojjjjjjDkojjjjDk
+jDDDDDDDkjDDDDDk
+jDDDDDDDkjDDDDDk
+jDDDDDDDCjDDDDDk
+jDDDDDDDCjDDDDDk
+jDDDDDDDekkkkkkk
+kkkkkkkkkojjjjDk
+ojjjCjjDkjDDDDDk
+jDDDDDDDkCDDDDDk
+jDDDDDDDkjDDDDDk
+jDDDDDDDkjDDDDDk
+jDDDDDDDkkkkkkkk
+jDDDDDDDkojjjCDk
+jDDDDDDDkjDDDDDk
+jDDDDDDDkjDDDDDk
+kkkkkkkkkkkkkkkk

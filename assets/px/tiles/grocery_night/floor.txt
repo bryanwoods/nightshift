@@ -1,21 +1,21 @@
 # floor 16x16
-# Checkered store floor, white and pale blue.
+# Checkered store floor, each square with a lit edge and a soft shadow. A shine runs across it.
 # rules: viewpoint
 
 @tile
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-xxxxxxxxuuuuuuuu
-uuuuuuuuxxxxxxxx
-uuuuuuuuxxxxxxxx
-uuuuuuuuxxxxxxxx
-uuuuuuuuxxxxxxxx
-uuuuuuuuxxxxxxxx
-uuuuuuuuxxxxxxxx
-uuuuuuuuxxxxxxxx
-ffffffffffffffff
+mmmmmmmuxxxuuuuf
+mxxxxxxuxuuuuuuf
+mxxxxxxuxuuuuuuf
+mxxxmxxuuuuuuuuf
+mxxmxxxuuuuuuuuf
+mxmxxxxuuuuuuuuf
+mxxxxxxuuuuuuuuf
+uuuuuuuuffffffff
+xxxuuuufmmmmmmmu
+xuuuuuufmxxxxxxu
+xuuuuuufmxxxxxxu
+uuuuuuufmxxxxxxu
+uuuuuuufmxxxxxxu
+uuuuuuufmxxxxxxu
+uuuuuuufmxxxxxxu
+ffffffffuuuuuuuu

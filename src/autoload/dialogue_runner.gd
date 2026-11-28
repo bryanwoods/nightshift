@@ -12,7 +12,7 @@ const DIR := "res://data/dialogue/"
 const COMMANDS: PackedStringArray = [
 	"set_flag", "clear_flag", "if_flag", "goto", "clock_add", "clock_set", "battle", "give_item",
 	"light", "move", "face", "shake", "wait", "music", "sfx", "end_night", "help_wanted", "save",
-	"take_item", "wear", "arcade", "reset_blocks",
+	"take_item", "wear", "arcade", "reset_blocks", "tickets",
 ]
 
 var dialogues: Dictionary = {}
@@ -204,6 +204,8 @@ func _command(line: Dictionary) -> bool:
 			Game.take_item(str(line.get("item", "")))
 		"wear":
 			Game.wear(str(line.get("outfit", "")))
+		"tickets":
+			Game.add_tickets(int(line.get("add", 0)), str(line.get("prize", "")))
 		"light":
 			Game.set_light(str(line.get("id", "")), bool(line.get("on", true)))
 		"move":

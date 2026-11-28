@@ -1,21 +1,21 @@
 # rock_face 16x16
-# Stone wall with an old copper pipe running along it.
+# Stone wall with an old copper pipe, round and shiny, held by iron bands.
 # rules: viewpoint, walls
 
 @tile
-jjjjjjjjjjjjjjjj
-jDjjjkjjjjDjjjkj
-jjjjkjjjjjjjjkjj
 kkkkkkkkkkkkkkkk
-CCllCCCCCCCllCCC
-oCoCCCCoCCCCCoCC
-DDDDDDDDDDDDDDDD
+kooooDkooooDkooD
+koDDDDkoDDDDkoDD
 kkkkkkkkkkkkkkkk
-jjjkjjjjjDjjjjjj
-jDjjjjkjjjjjkjjj
-jjjjjjjjjjjjjjjj
-kjjjDjjjjkjjjjDj
-jjjjjjkjjjjjjjjj
-jjDjjjjjjjDjjjjj
-DDDDDDDDDDDDDDDD
+oDkooooDkooooDkD
 kkkkkkkkkkkkkkkk
+yyyylkymmyyylkyy
+llllkellllllkell
+CCCCkkCCCCCCkkCC
+DDDDkkDDDDDDkkDD
+kkkkkkkkkkkkkkkk
+ooDkooooDkooooDD
+oDDkoDDDDkoDDDDD
+kkkkkkkkkkkkkkkk
+koooooDkoooooDkD
+koDDDDDkoDDDDDkD

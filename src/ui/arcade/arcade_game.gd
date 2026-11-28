@@ -11,6 +11,11 @@ var rng := RandomNumberGenerator.new()
 var shake: float = 0.0
 var flash: float = 0.0
 var freeze: float = 0.0
+## A prize item the player won, and a line the game-over card shows instead of the score.
+var prize: String = ""
+var message: String = ""
+## True: the machine takes one try, so the game-over card only lets you leave.
+var one_try: bool = false
 var flash_color := Color.WHITE
 var _parts: Array = []
 var _popups: Array = []

@@ -52,6 +52,21 @@ func commit() -> void:
 		saved.emit()
 
 
+func keep_tickets(prize: String) -> void:
+	if committed.is_empty():
+		committed = snapshot()
+	var t: Dictionary = committed.get("tally", {})
+	t["tickets"] = Game.tally["tickets"]
+	committed["tally"] = t
+	var held: Array = committed.get("items", [])
+	if prize != "" and (prize.begins_with("plush_") or not prize in held):
+		held.append(prize)
+	committed["items"] = held
+	var f := FileAccess.open(PATH, FileAccess.WRITE)
+	if f:
+		f.store_string(JSON.stringify(committed, "  "))
+
+
 func revert() -> void:
 	_apply(committed)
 

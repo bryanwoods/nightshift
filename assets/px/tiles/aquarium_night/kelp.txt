@@ -1,0 +1,21 @@
+# kelp 16x16
+# A planter of tall wavy kelp.
+# rules: viewpoint, walls
+
+@tile
+squqsssdsssssssd
+ssssssvduqsssssd
+sssssviduvsssssd
+qssssvwdvwssquud
+usssssvwsvssquud
+ssssqvswvisvsssd
+ssssuvwdvsvwsssd
+ddddddvdwvdvdddd
+sssssvwdvqvusssd
+ssssssvdvsvqsssd
+suuqsssdsssssssd
+suukooooooookssd
+ssskjjjjjjjjkssd
+ssskjjjjjjjjkssd
+ssskDDDDDDDDkuqd
+dddkkkkkkkkkkddd

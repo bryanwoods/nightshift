@@ -13,6 +13,10 @@ var hustle_zone: float = 0.22
 var hit_flash: float = 0.0
 var rewind_flash: float = 0.0
 var token_tint: Color = Color.WHITE
+## Neon pajamas: in a dark box, an aqua glow around the token shows the nearby projectiles.
+var neon: bool = false
+
+const NEON_REACH := 30.0
 
 var _clip: Control
 var _layer: Node2D
@@ -84,6 +88,19 @@ func _draw_layer() -> void:
 	var half := size / 2.0
 	var dark := pattern != null and pattern.dark
 	_layer.draw_rect(Rect2(-half, size), _c["ink"] if dark else _c["night"])
+	if pattern and pattern.params.get("water", false) and not dark:
+		var y := -half.y
+		while y < half.y:
+			_layer.draw_rect(Rect2(-half.x, y, size.x, 4), _c["dusk"].lerp(_c["night"], (y + half.y) / size.y))
+			y += 4.0
+		for i in 14:
+			var rx := fposmod(i * 37.0 + sin(pattern.t * 0.8 + i) * 12.0, size.x) - half.x
+			var ry := fposmod(i * 23.0 + pattern.t * 6.0, size.y * 0.5) - half.y
+			_layer.draw_rect(Rect2(rx, ry, 6 + i % 4, 1), Color(_c["aqua"], 0.18))
+		for i in 8:
+			var bx := fposmod(i * 41.0, size.x) - half.x + sin(pattern.t * 2.0 + i) * 2.0
+			var by := half.y - fposmod(pattern.t * (14.0 + i * 3.0) + i * 19.0, size.y)
+			_layer.draw_rect(Rect2(bx, by, 1, 1), Color(_c["seafoam"], 0.5))
 	if pattern and pattern.plate:
 		var rim := (half - Vector2.ONE) * minf(1.0, pattern.t / 0.4)
 		_ellipse(Vector2.ZERO, rim, _c["fog"])
@@ -97,6 +114,13 @@ func _draw_layer() -> void:
 		var col := Game.color(str(pattern.params.get("color", "moon")))
 		for b in pattern.bullets:
 			_draw_bullet(b, half, col)
+	elif pattern and neon:
+		for i in 4:
+			_layer.draw_circle(token, NEON_REACH * (1.0 - i * 0.2), Color(_c["aqua"], 0.07))
+		var col := Game.color(str(pattern.params.get("color", "moon")))
+		for b in pattern.bullets:
+			if b.pos.distance_to(token) < NEON_REACH + 4.0:
+				_draw_bullet(b, half, col)
 		if pattern.charge > 0.0:
 			var full := pattern.charge >= Pattern.CHARGE_FULL
 			var ring := 3.0 + 6.0 * minf(1.0, pattern.charge / Pattern.CHARGE_FULL)
@@ -135,6 +159,20 @@ func _draw_layer() -> void:
 
 func _draw_bullet(b: Pattern.Bullet, half: Vector2, col: Color) -> void:
 	match b.kind:
+		Pattern.Kind.BAR when pattern.params.get("hedge", false):
+			var top := b.gap_center - b.gap / 2.0
+			var bottom := b.gap_center + b.gap / 2.0
+			for part: Vector2 in [Vector2(-half.y, top), Vector2(bottom, half.y)]:
+				var x0 := b.pos.x - b.width / 2.0
+				_layer.draw_rect(Rect2(x0, part.x, b.width, part.y - part.x), _c["moss"])
+				_layer.draw_rect(Rect2(x0 + 1, part.x, 2, part.y - part.x), _c["wake"])
+				var edge := part.y if part.x < top + 0.1 and part.x <= -half.y + 0.1 else part.x
+				for k in int(b.width / 3.0) + 1:
+					_layer.draw_circle(Vector2(x0 + k * 3.0 + 1.0, edge), 2.0, _c["moss"])
+				var yy := part.x + 4.0
+				while yy < part.y - 2.0:
+					_layer.draw_rect(Rect2(x0 + 3 + fmod(yy * 1.7, b.width - 5.0), yy, 2, 1), _c["wake"])
+					yy += 6.0
 		Pattern.Kind.BAR when pattern.params.get("laser", false):
 			var top := b.gap_center - b.gap / 2.0
 			var bottom := b.gap_center + b.gap / 2.0
@@ -202,6 +240,13 @@ func _draw_bullet(b: Pattern.Bullet, half: Vector2, col: Color) -> void:
 					_layer.draw_rect(Rect2(b.pos.x + x, neck, 2, Pattern.FORK_TINES), _c["moon"])
 				_layer.draw_rect(Rect2(b.pos.x - 5, neck - 3, 10, 3), _c["moon"])
 				_layer.draw_rect(Rect2(b.pos.x - 2, -half.y, 4, maxf(0.0, neck - 3 + half.y)), _c["fog"])
+		Pattern.Kind.BLOCK when pattern.params.get("pancake", false):
+			var r := Rect2(b.pos.x - b.width / 2.0, b.pos.y - b.radius, b.width, b.radius * 2.0)
+			_layer.draw_rect(r.grow_individual(-1, 0, -1, 0), _c["straw"])
+			_layer.draw_rect(Rect2(r.position.x, r.position.y + 1, r.size.x, r.size.y - 2), _c["straw"])
+			_layer.draw_rect(Rect2(r.position.x + 1, r.end.y - 3, r.size.x - 2, 2), _c["honey"])
+			_layer.draw_rect(Rect2(r.position.x + 2, r.position.y, r.size.x - 4, 1), _c["moon"])
+			_layer.draw_rect(Rect2(r.get_center().x - 3, r.position.y - 2, 6, 2), _c["lamp"])
 		Pattern.Kind.BLOCK:
 			_layer.draw_rect(Rect2(b.pos.x - b.width / 2.0 + 0.5, b.pos.y - b.radius, b.width - 1.0, b.radius * 2.0), col)
 		Pattern.Kind.LANE when pattern.params.get("lava", false):

@@ -105,3 +105,15 @@ func _update_flashlight() -> void:
 func _dress() -> void:
 	var path := "res://assets/sprites/tadzio_%s.png" % Game.outfit()
 	sprite.texture = load(path if ResourceLoader.exists(path) else "res://assets/sprites/tadzio.png")
+	var glow := get_node_or_null("NeonGlow") as PointLight2D
+	if Game.outfit() == "neon" and glow == null:
+		glow = PointLight2D.new()
+		glow.name = "NeonGlow"
+		glow.texture = load("res://assets/sprites/light_radial.png")
+		glow.color = Game.color("aqua")
+		glow.energy = 0.7
+		glow.texture_scale = 0.7
+		glow.position = Vector2(0, -12)
+		add_child(glow)
+	elif Game.outfit() != "neon" and glow:
+		glow.queue_free()

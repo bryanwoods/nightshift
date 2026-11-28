@@ -1,0 +1,87 @@
+# diver 16x32
+# The town sheet: diver_battle at half size, with the mask drawn again by hand.
+# Painted: lit from the top left, rounded forms, a cool rim on the shadow side.
+# rules: viewpoint, outline, characters
+
+@down_0
+................
+.............h..
+.....kkkkkk..h..
+....kffffssk.l..
+...kffffsssskl..
+...kfkkkkkkskl..
+..kfkmxmmAAkql..
+..kfkxmmmAAkql..
+..kskmkmmAkkql..
+..kskFmmmAAFonk.
+...kskkkkkknfsdk
+...ksdddddnnfsdk
+....kddddnnkfsdk
+....qqqqqqqqqsdk
+..kkufffssslfsdk
+.kfsuffsfsssfsdk
+.kfsufssssssfsdk
+.kfsusssfssdfsdk
+.kfsusssssddqCyk
+.kfsusssfdddqCyk
+.kfsussssdddqCyk
+.kfsussdfddnqCyk
+.kfsuskklkkneCyk
+..knuddddnnleCyk
+....kfddnndkkkk.
+....kfsdfsdk....
+....kfsdfsdk....
+....kfsdfsdk....
+....kfsdfsdk....
+..kkkfsdfsdkkk..
+.kwwwwwwwwwwwwk.
+.kvvvvvvvvvvvvk.
+
+@down_1
+................
+.............h..
+.....kkkkkk..h..
+....kffffssk.l..
+...kffffsssskl..
+...kfkkkkkkskl..
+..kfkmxmmAAkql..
+..kfkxmmmAAkql..
+..kskmkmmAkkqnk.
+..kskFmmmAAFosdk
+...kskkkkkknfsdk
+...ksdddddnnfsdk
+....kddddnnkfsdk
+....qqqqqqqqqsdk
+..kkufffssslfsdk
+.kfsuffsfsssfsdk
+.kfsufssssssfsdk
+.kfsusssfssdfsdk
+.kfsusssssddqCyk
+.kfsusssfdddqCyk
+.kfsussssdddqCyk
+.kfsussdfddnqCyk
+.kfsuskklkkneCyk
+..knuddddnnleCyk
+....kfddnndkkkk.
+....kfsdfsdk....
+....kfsdfsdk....
+....kfsdfsdk....
+....kfsdfsdk....
+..kkkfsdfsdkkk..
+.kwwwwwwwwwwwwk.
+.kvvvvvvvvvvvvk.
+
+@down_2 = down_0
+@down_3 = down_1
+@up_0 = down_0
+@up_1 = down_1
+@up_2 = down_0
+@up_3 = down_1
+@left_0 = down_0
+@left_1 = down_1
+@left_2 = down_0
+@left_3 = down_1
+@right_0 = down_0
+@right_1 = down_1
+@right_2 = down_0
+@right_3 = down_1

@@ -1,0 +1,12 @@
+# cat_seg 8x8
+# A piece of Long Cat's long body.
+
+@sprite
+........
+.kkkkkk.
+kyoooook
+koooCook
+kooCoook
+koooooDk
+.kkkkkk.
+........

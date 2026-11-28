@@ -1,0 +1,13 @@
+# fish_clown_r 13x9
+# A clown fish swimming right.
+
+@sprite
+......kkk....
+.kk..kelek...
+kek.kemmmek..
+keekeekmkeek.
+keeeeemmmeexk
+.keeekmmmkmek
+.kekeemmmeek.
+.kk.kkeeekk..
+......kkk....

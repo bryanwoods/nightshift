@@ -1,0 +1,12 @@
+# cat_head 8x8
+# Long Cat's head.
+
+@sprite
+k.k..k.k
+kokkkkok
+kooooook
+kokooook
+kooooook
+koFookok
+.kkkkkk.
+........

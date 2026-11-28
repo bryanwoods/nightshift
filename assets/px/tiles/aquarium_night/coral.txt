@@ -1,0 +1,21 @@
+# coral 16x16
+# A planter of pink and orange coral.
+# rules: viewpoint, walls
+
+@tile
+squqsssdsssssssd
+sssssssduqsssssd
+sssssssduqsssssd
+qssssmsdshssquud
+usssFkFdhmhsquud
+ssssqFsFshsesssd
+ssssFBFdshkehssd
+dddddFFhhhdedddd
+ssssssFBhheusssd
+sssssssFBeqqsssd
+suuqsssdsssssssd
+suukooooooookssd
+ssskjjjjjjjjkssd
+ssskjjjjjjjjkssd
+ssskDDDDDDDDkuqd
+dddkkkkkkkkkkddd

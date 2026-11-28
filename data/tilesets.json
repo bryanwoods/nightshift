@@ -6,20 +6,20 @@
       "tiles": ["wall", "wall_face", "floor", "rug", "bed_head", "bed_foot", "desk", "clock_radio",
                 "window", "drawing", "closet", "door", "door_closed", "stairs", "counter", "stove",
                 "fridge", "table", "chair", "tile_floor", "nightstand", "nightstand_card", "plant", "shelf",
-                "railing", "sink", "drawing_torn"],
+                "railing", "sink", "drawing_torn", "pet_tank_a", "pet_tank_b", "pet_tank_e", "pet_tank_c", "pet_tank_d", "pet_tank_f"],
       "solid": ["wall", "wall_face", "bed_head", "bed_foot", "desk", "clock_radio", "window", "drawing",
                 "closet", "door_closed", "counter", "stove", "fridge", "table", "chair", "nightstand",
-                "nightstand_card", "plant", "shelf", "railing", "sink", "drawing_torn"]
+                "nightstand_card", "plant", "shelf", "railing", "sink", "drawing_torn", "pet_tank_a", "pet_tank_b", "pet_tank_e", "pet_tank_c", "pet_tank_d", "pet_tank_f"]
     },
     "home_morning": {
       "png": "res://assets/tiles/home_morning.png",
       "tiles": ["wall", "wall_face", "floor", "rug", "bed_head", "bed_foot", "desk", "clock_radio",
                 "window", "drawing", "closet", "door", "door_closed", "stairs", "counter", "stove",
                 "fridge", "table", "chair", "tile_floor", "nightstand", "nightstand_card", "plant", "shelf",
-                "railing", "sink", "drawing_torn"],
+                "railing", "sink", "drawing_torn", "pet_tank_a", "pet_tank_b", "pet_tank_e", "pet_tank_c", "pet_tank_d", "pet_tank_f"],
       "solid": ["wall", "wall_face", "bed_head", "bed_foot", "desk", "clock_radio", "window", "drawing",
                 "closet", "door_closed", "counter", "stove", "fridge", "table", "chair", "nightstand",
-                "nightstand_card", "plant", "shelf", "railing", "sink", "drawing_torn"]
+                "nightstand_card", "plant", "shelf", "railing", "sink", "drawing_torn", "pet_tank_a", "pet_tank_b", "pet_tank_e", "pet_tank_c", "pet_tank_d", "pet_tank_f"]
     },
     "town_night": {
       "png": "res://assets/tiles/town_night.png",
@@ -27,7 +27,7 @@
                 "hedge", "tree", "fence", "gate", "lamp_post", "mailbox", "bench", "shop_wall",
                 "shop_window_lit", "shop_window", "bakery_door", "bakery_sign", "cobble", "tower", "tower_face", "fountain",
                 "depot_wall", "rolling_door", "side_door", "side_door_closed", "punch_clock", "crate", "flowerbed", "ladder_broken",
-                "path", "back_door", "porch", "house_door_bread", "bread_cart", "puddle", "alley_gap", "notice_board", "ivy_gap", "pj_stack", "mirror", "cat_bed", "arcade_door", "hatch", "grocery_door"],
+                "path", "back_door", "porch", "house_door_bread", "bread_cart", "puddle", "alley_gap", "notice_board", "ivy_gap", "pj_stack", "mirror", "cat_bed", "arcade_door", "hatch", "grocery_door", "aquarium_door"],
       "solid": ["roof", "house_wall", "house_window", "house_door", "hedge", "tree", "fence", "lamp_post",
                 "mailbox", "bench", "shop_wall", "shop_window_lit", "shop_window", "bakery_door", "bakery_sign",
                 "tower", "tower_face", "fountain", "depot_wall", "rolling_door", "side_door_closed", "punch_clock",
@@ -58,6 +58,11 @@
       "png": "res://assets/tiles/grocery_night.png",
       "tiles": ["wall", "wall_face", "sign", "floor", "shelf_cans", "shelf_fruit", "freezer", "counter", "door"],
       "solid": ["wall", "wall_face", "sign", "shelf_cans", "shelf_fruit", "freezer", "counter"]
+    },
+    "aquarium_night": {
+      "png": "res://assets/tiles/aquarium_night.png",
+      "tiles": ["wall", "wall_face", "tank", "tank_shark", "floor", "kelp", "coral", "desk", "door"],
+      "solid": ["wall", "wall_face", "tank", "tank_shark", "kelp", "coral", "desk"]
     },
     "terrarium_night": {
       "png": "res://assets/tiles/terrarium_night.png",

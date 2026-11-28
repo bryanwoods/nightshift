@@ -1,6 +1,6 @@
 extends Node
 ## Fights one worker with no room around it. Confirm after the result fights again.
-## Run: godot res://dev/test_battle.tscn -- worker=unbaker [wick] [watch] [pattern=fork]
+## Run: godot res://dev/test_battle.tscn -- worker=unbaker [wick] [watch] [pattern=fork] [items=plush_wick*3,mega_soda]
 ## pattern= swaps the worker's attacks for that one pattern (with the worker's own numbers for it,
 ## if it has it), then a harder round of it.
 
@@ -22,6 +22,11 @@ func _ready() -> void:
 			Game.set_flag("has_watch")
 		elif a.begins_with("wear="):
 			Game.wear(a.trim_prefix("wear="))
+		elif a.begins_with("items="):
+			for it in a.trim_prefix("items=").split(",", false):
+				var parts := it.split("*")
+				for n in (int(parts[1]) if parts.size() > 1 else 1):
+					Game.give_item(parts[0])
 	var layer := CanvasLayer.new()
 	add_child(layer)
 	_info = Label.new()

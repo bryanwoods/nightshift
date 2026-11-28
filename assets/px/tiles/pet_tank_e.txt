@@ -1,0 +1,21 @@
+# pet_tank_e 16x16
+# One corner of Tadzio's big fish tank, where the adopted pets live.
+# rules: viewpoint, walls, warm
+
+@tile
+kkkkkkkkkkkkkkkk
+fffffffffffffffk
+sssssssssssssssk
+uuuuuxxxxuuuuuxk
+uuuuuuuuuuuuuuuk
+uuuuuuuuuuuuuuuk
+qqqqqqqqqqqqqqqk
+qqqqqqqqqqqqqqqk
+qqqqqqqqqqqqqqqk
+qqqqqqqqqqqqqqqk
+qqqqqqqqqqqqqqqk
+qqqqqqqqqqqqqwqk
+qqqqqqqqqqqqvqqk
+sssssssssssswssk
+ssssssssssssswsk
+ssssssvssssssvsk

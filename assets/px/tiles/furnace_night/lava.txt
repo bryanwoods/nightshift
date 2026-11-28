@@ -1,21 +1,21 @@
 # lava 16x16
-# A pool of bubbling lava, glowing too bright to look at.
+# Flowing lava with hot swirls and bubbles. It tiles, so pools join up.
 # rules: viewpoint, warm
 
 @tile
-kkkkkkkkkkkkkkkk
-kDCCCCCCCCCCCCDk
-kCeeeeeeeeeeeeCk
-kCeelleeeeeeeeCk
-kCellyleeeelleCk
-kCeelleeeelylCCk
-kCeeeeeeeeelleCk
-kCeeeeelleeeeeCk
-kCelleelmleeeeCk
-kCeellelleeeeeCk
-kCeeeeeeeeelleCk
-kCeeeeeeeeeleeCk
-kCCeeeeeeeeeeCCk
-kDCCCCCCCCCCCCDk
-kDDDDDDDDDDDDDDk
-kkkkkkkkkkkkkkkk
+llllleeeCCCCeeel
+lyyyyleeCCCCCCee
+lyyyyyleeCCCCCee
+ellymylleeCCDDCe
+eelllelleeeeCCee
+eeeeCeeeeeeeeeee
+leeeeeeeeeeellll
+ylleeCCCCCeellyy
+yylleCCCCCCeelyy
+yyyleeCCCCmmlely
+lyllleeeCClleeel
+eeeeeeeeeeeeCeee
+eeDeeeeeeeeleeee
+eeCCCCeeellyylle
+eeCCCCCeellyyyyl
+leeCCCCCeelyyyyy

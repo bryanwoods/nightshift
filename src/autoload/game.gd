@@ -14,6 +14,7 @@ signal charges_changed
 const WORLD := "res://src/overworld/world.tscn"
 const TITLE := "res://src/ui/title_screen.tscn"
 const NIGHT_END := "res://src/ui/night_end_screen.tscn"
+const FINALE := "res://src/ui/finale.tscn"
 const LAMPS := "res://src/ui/lamps_screen.tscn"
 const BOARD := "res://src/ui/help_wanted_board.gd"
 const ARCADE := "res://src/ui/arcade.gd"
@@ -28,7 +29,7 @@ var night: int = 1
 var flags: Dictionary = {}
 var items: Array[String] = []
 var hours: int = 0
-var tally: Dictionary = {"helper_count": 0, "hustler_count": 0, "finished_count": 0}
+var tally: Dictionary = {"helper_count": 0, "hustler_count": 0, "finished_count": 0, "tickets": 0}
 var seen: Dictionary = {}
 ## Evening is the house before 2:00, night is the running clock, morning is after the night ends.
 var time_state: TimeState:
@@ -145,6 +146,7 @@ func fmt(s: String) -> String:
 	var keys: Dictionary = ui.get("pad_keys" if Input.get_connected_joypads().size() > 0 else "keys", {})
 	for k in keys:
 		s = s.replace("{%s}" % k, str(keys[k]))
+	s = s.replace("{tickets}", str(tally["tickets"]))
 	var costs: Dictionary = tuning.get("costs", {})
 	for k in costs:
 		s = s.replace("{cost_%s}" % k, str(int(costs[k])))
@@ -184,7 +186,21 @@ func cond_ok(d: Dictionary) -> bool:
 	for f in _names(d.get("unless_flag", [])) + _names(d.get("unless_gone", [])).map(func(w: String) -> String: return "gone_" + w):
 		if has_flag(f):
 			return false
+	if d.has("if_pacifist") and pacifist() != bool(d["if_pacifist"]):
+		return false
+	if d.has("if_tickets") and tally["tickets"] < int(d["if_tickets"]):
+		return false
+	if d.has("unless_tickets") and tally["tickets"] >= int(d["unless_tickets"]):
+		return false
 	return true
+
+
+## Tickets and prizes skip the lamp rule: they are written to the save at once and are never
+## forgotten when a night ends.
+func add_tickets(n: int, prize: String = "") -> void:
+	tally["tickets"] = maxi(0, tally["tickets"] + n)
+	give_item(prize)
+	SaveManager.keep_tickets(prize)
 
 
 func _names(v: Variant) -> Array:
@@ -193,8 +209,9 @@ func _names(v: Variant) -> Array:
 	return [] if str(v) == "" else [str(v)]
 
 
+## Plushes stack: every copy counts. Everything else you hold one of.
 func give_item(item: String) -> void:
-	if item != "" and not item in items:
+	if item != "" and (item.begins_with("plush_") or not item in items):
 		items.append(item)
 
 
@@ -364,10 +381,34 @@ func end_night(reason: String) -> void:
 	in_battle = false
 	busy = true
 	overlay_open = false
+	var tucked := has_flag("angel_tucked")
+	var finale := (complete() or tucked) and not has_flag("finale_seen")
 	last_forgotten = SaveManager.pending()
 	SaveManager.revert()
+	if finale:
+		set_flag("finale_seen")
+		if tucked:
+			set_flag("angel_tucked")
+			set_flag("wick_joined")
+		SaveManager.commit()
+		get_tree().change_scene_to_file(FINALE)
+		scene_changed.emit("finale")
+		return
 	get_tree().change_scene_to_file(LAMPS)
 	scene_changed.emit("lamps")
+
+
+## Nobody clocked out, and every worker in tuning angel_workers was met and left awake.
+func pacifist() -> bool:
+	var met := friends() + enemies()
+	return gone().is_empty() and (tuning.get("angel_workers", []) as Array).all(func(w: String) -> bool: return w in met)
+
+
+## 100%: every worker in tuning complete_friends is a friend and every complete_flags flag is set.
+func complete() -> bool:
+	var pals := friends()
+	return (tuning.get("complete_friends", []) as Array).all(func(w: String) -> bool: return w in pals) \
+		and (tuning.get("complete_flags", []) as Array).all(func(f: String) -> bool: return has_flag(f))
 
 
 func go_to_morning() -> void:

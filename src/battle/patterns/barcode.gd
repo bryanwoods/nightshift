@@ -1,6 +1,7 @@
 extends Pattern
 ## A barcode slides across the box: red stripes of different widths, each with a gap at a
-## different height. Slip through the gaps as the stripes pass. Params: stripes, speed, gap (px).
+## different height. Slip through the gaps as the stripes pass. Params: stripes, speed, gap (px),
+## width (px, or leave it out for mixed widths).
 
 
 func _spawn() -> void:
@@ -10,7 +11,7 @@ func _spawn() -> void:
 	while spawned < n and t >= 0.3 + spawned * span / n:
 		var b := Bullet.new()
 		b.kind = Kind.BAR
-		b.width = [2.0, 3.0, 5.0, 2.0, 7.0][rng.randi() % 5]
+		b.width = float(params.get("width", [2.0, 3.0, 5.0, 2.0, 7.0][rng.randi() % 5]))
 		b.pos = Vector2(half.x + 6, 0)
 		b.vel = Vector2(-speed, 0)
 		b.gap = float(params.get("gap", 22))

@@ -40,7 +40,10 @@
   "dark_music_pitch": 0.8,
   "dark_music_skip": ["wick_theme"],
   "music_picks": { "street_loop": ["street_remembering", "street_stroll", "street_lantern"] },
-  "all_gone_workers": ["no_job", "puddle_keeper", "unbaker", "window_washer", "jar_keeper"],
+  "complete_friends": ["puddle_keeper", "unbaker", "window_washer", "jar_keeper", "no_job", "curfew", "lava_blob", "grocer", "hiscore", "diver"],
+  "angel_workers": ["puddle_keeper", "unbaker", "window_washer", "jar_keeper", "no_job", "lava_blob", "grocer", "hiscore", "diver"],
+  "complete_flags": ["puzzle_1", "puzzle_2", "puzzle_3"],
+  "all_gone_workers": ["no_job", "puddle_keeper", "unbaker", "window_washer", "jar_keeper", "lava_blob", "grocer", "hiscore", "diver"],
   "warm_light": true,
   "battle_clock": false
 }

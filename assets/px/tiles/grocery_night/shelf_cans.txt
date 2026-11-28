@@ -1,21 +1,21 @@
 # shelf_cans 16x16
-# A shelf of cans. Every price tag is missing.
+# A wooden shelf of shaded cans with bright labels. The price tags are gone.
 # rules: viewpoint, walls
 
 @tile
-kkkkkkkkkkkkkkkk
-kjjjjjjjjjjjjjjk
-kkkkkkkkkkkkkkkk
-khhfkqqfkwwfkhhk
-khmfkqmfkwmfkhmk
-khhfkqqfkwwfkhhk
-kjjjjjjjjjjjjjjk
-kollokokokollokk
-kkkkkkkkkkkkkkkk
-kwwfkeefkhhfkqqk
-kwmfkemfkhmfkqmk
-kwwfkeefkhhfkqqk
-kjjjjjjjjjjjjjjk
-kollokokokollokk
-kkkkkkkkkkkkkkkk
-kjjjjjjjjjjjjjjk
+oooooooooooooooD
+ojjjjjjjjjjjjjjD
+ojjjjjjjjjjjjjjD
+onhhDnqqsnwwvnnD
+onmyDnmysnmyvnnD
+onhhDnqqsnwwvnnD
+onhhDnqqsnwwvnnD
+oyjlljjjjjjjjjjD
+onxmfnxmfnxmfnnD
+onwwvnhhDnllCnnD
+onmyvnmyDnmyCnnD
+onwwvnhhDnllCnnD
+onwwvnhhDnllCnnD
+oyjjjjjjjjjlljjD
+oooooooooooooooD
+oDDDDDDDDDDDDDDD

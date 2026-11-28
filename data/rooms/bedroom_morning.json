@@ -19,9 +19,21 @@
   ],
   "spawns": { "default": [2, 3, "up"] },
   "overrides": [
+    { "x": 8, "y": 4, "tile": "pet_tank_a", "if_flag": "has_pet" },
+    { "x": 9, "y": 4, "tile": "pet_tank_b", "if_flag": "has_pet" },
+    { "x": 10, "y": 4, "tile": "pet_tank_e", "if_flag": "has_pet" },
+    { "x": 8, "y": 5, "tile": "pet_tank_c", "if_flag": "has_pet" },
+    { "x": 9, "y": 5, "tile": "pet_tank_d", "if_flag": "has_pet" },
+    { "x": 10, "y": 5, "tile": "pet_tank_f", "if_flag": "has_pet" },
     { "x": 5, "y": 1, "tile": "drawing_torn", "if_flag": "drawing_torn" }
   ],
   "entities": [
+    { "type": "npc", "id": "house_cat", "sprite": "house_cat", "x": 5, "y": 4, "facing": "down", "idle_frames": 4, "dialogue": "house_cat_pet" },
+    { "type": "inspect", "x": 8, "y": 4, "w": 3, "h": 2, "dialogue": "pet_tank_look", "if_flag": "has_pet" },
+    { "type": "npc", "id": "pet_chomp", "sprite": "pet_chomp", "x": 9, "y": 5, "facing": "down", "idle_frames": 2, "dialogue": "pet_chomp_talk", "if_flag": "pet_shark" },
+    { "type": "npc", "id": "pet_bubbles", "sprite": "pet_bubbles", "x": 9, "y": 4, "facing": "down", "idle_frames": 2, "dialogue": "pet_bubbles_talk", "if_flag": "pet_goldfish" },
+    { "type": "npc", "id": "pet_shelly", "sprite": "pet_shelly", "x": 10, "y": 4, "facing": "down", "idle_frames": 2, "dialogue": "pet_shelly_talk", "if_flag": "pet_turtle" },
+    { "type": "npc", "id": "pet_pinky", "sprite": "pet_pinky", "x": 8, "y": 4, "facing": "down", "idle_frames": 2, "dialogue": "pet_pinky_talk", "if_flag": "pet_axolotl" },
     { "type": "inspect", "x": 2, "y": 2, "dialogue": "morning_card" },
     { "type": "inspect", "x": 10, "y": 2, "dialogue": "morning_clock" },
     { "type": "inspect", "x": 8, "y": 1, "dialogue": "morning_window" },
@@ -30,7 +42,9 @@
     { "type": "inspect", "x": 5, "y": 1, "dialogue": "bedroom_drawing_torn", "if_flag": "drawing_torn" },
     { "type": "inspect", "x": 5, "y": 8, "dialogue": "morning_door" }
   ],
-  "lights": [],
+  "lights": [
+    { "id": "pet_tank_glow", "x": 9, "y": 5, "radius": 34, "color": "aqua", "energy": 0.45, "on": false, "if_flag": "has_pet" }
+  ],
   "ambient": 1.0,
   "music": "none",
   "hud": false,

@@ -1,0 +1,21 @@
+# aquarium_door 16x16
+# The aquarium's door on the Square, under a sign of three fish.
+# rules: viewpoint, walls, doors, warm
+
+@tile
+ffffffffffffffff
+kqqkekqkqkqklqqk
+kqqemeqqxqqllqqk
+kkkkkkkkkkkkkkkk
+ssssssssssssssss
+nnkkkkkkkkkkkknn
+nnkssssssssssknn
+nnksqqqssqqqsknn
+nnksuqqssuqqsknn
+nnksquqssquqsknn
+nnksqqlssmqqsknn
+nnksqqlssmqqsknn
+nnksqqqssqqqsknn
+nnksqqqssqqqsknn
+nnksqqqssqqqsknn
+nnkssssssssssknn

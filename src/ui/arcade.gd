@@ -2,9 +2,11 @@ extends CanvasLayer
 ## An arcade machine: a title card, one small game from src/ui/arcade/, then the score.
 
 const FONT := preload("res://assets/fonts/m6x11.ttf")
-const MARQUEE := {"maze": "violet", "hop": "aqua", "catch": "lamp", "cat": "honey", "moon": "lilac", "stack": "straw", "lamps": "ember", "flap": "wake"}
+const MARQUEE := {"claw": "blossom", "maze": "violet", "hop": "aqua", "catch": "lamp", "cat": "honey", "moon": "lilac", "stack": "straw", "lamps": "ember", "flap": "wake"}
 
 const PITCH := {"maze": 1.0, "hop": 1.12, "catch": 1.25, "cat": 0.94, "moon": 1.33, "stack": 0.84, "lamps": 0.89, "flap": 1.19}
+
+const POINTS_PER_TICKET := {"maze": 60, "hop": 15, "catch": 10, "cat": 5, "moon": 35, "stack": 6, "lamps": 8, "flap": 3}
 
 static var best: Dictionary = {}
 
@@ -16,6 +18,7 @@ var _ready_at: int = 0
 var _clock: float = 0.0
 var _new_best := false
 var _over_at: float = 0.0
+var _won: int = 0
 
 
 func _ready() -> void:
@@ -42,17 +45,21 @@ func _process(dt: float) -> void:
 			_state = "over"
 			_new_best = _game.score > int(best.get(game_id, 0))
 			best[game_id] = maxi(int(best.get(game_id, 0)), _game.score)
+			_won = _game.score / int(POINTS_PER_TICKET.get(game_id, 1 << 30))
+			_won = _won * (2 + Game.items.count("plush_coin")) / 2
+			if _won > 0 or _game.prize != "":
+				Game.add_tickets(_won, _game.prize)
 			_game.jolt(4.0)
 			_over_at = _clock + 0.7
 			AudioBus.sfx("a_over", PITCH.get(game_id, 1.0))
 			_ready_at = Time.get_ticks_msec() + 900
-	elif Input.is_action_just_pressed("confirm"):
+	elif Input.is_action_just_pressed("confirm") and not (_state == "over" and _game.one_try):
 		_game.score = 0
 		_game.reset()
 		_game.freeze = 1.0
 		_state = "play"
 		AudioBus.sfx("a_coin", PITCH.get(game_id, 1.0))
-	elif Input.is_action_just_pressed("cancel"):
+	elif Input.is_action_just_pressed("cancel") or (_state == "over" and _game.one_try and Input.is_action_just_pressed("confirm")):
 		AudioBus.sfx("cancel")
 		DialogueRunner.last_end_msec = Time.get_ticks_msec()
 		queue_free()
@@ -71,7 +78,7 @@ func _draw_screen() -> void:
 		c.draw_rect(Rect2(0, 0, 320, 180), Color(_game.flash_color, _game.flash * 0.5))
 	if _state == "title":
 		_title(c, tint)
-	else:
+	elif not _game.one_try:
 		_text(Game.text("arcade_score").replace("{n}", str(_game.score)), Vector2(7, 12), "ink", 16, HORIZONTAL_ALIGNMENT_LEFT)
 		_text(Game.text("arcade_score").replace("{n}", str(_game.score)), Vector2(6, 11), "moon", 16, HORIZONTAL_ALIGNMENT_LEFT)
 	if _state == "play" and _game.freeze > 0.0 and _game.score == 0:
@@ -110,12 +117,18 @@ func _card(c: CanvasItem, tint: Color) -> void:
 	c.draw_rect(r, Color(Game.color("night"), 0.95))
 	c.draw_rect(r, tint, false)
 	c.draw_rect(r.grow(-2), Color(tint, 0.4), false)
-	_text(Game.text("arcade_over"), Vector2(0, 68), "hush", 16)
-	_text(Game.text("arcade_score").replace("{n}", str(_game.score)), Vector2(0, 88), "moon")
+	if _game.message != "":
+		_text(_game.message, Vector2(0, 80), "lamp", 16)
+		_text(Game.fmt(Game.text("arcade_have")), Vector2(0, 104), "fog")
+		_text(Game.text("arcade_leave" if _game.one_try else "arcade_again"), Vector2(0, 124), "fog")
+		return
+	_text(Game.text("arcade_over"), Vector2(0, 64), "hush", 16)
+	_text(Game.text("arcade_score").replace("{n}", str(_game.score)), Vector2(0, 80), "moon")
 	if _new_best and int(_clock * 4.0) % 2 == 0:
-		_text(Game.text("arcade_new_best"), Vector2(0, 104), "wake")
+		_text(Game.text("arcade_new_best"), Vector2(0, 94), "wake")
 	elif not _new_best:
-		_text(Game.text("arcade_best").replace("{n}", str(best.get(game_id, 0))), Vector2(0, 104), "lamp")
+		_text(Game.text("arcade_best").replace("{n}", str(best.get(game_id, 0))), Vector2(0, 94), "lamp")
+	_text(Game.text("arcade_tickets").replace("{n}", str(_won)), Vector2(0, 109), "wake" if _won > 0 else "fog")
 	_text(Game.text("arcade_again"), Vector2(0, 124), "fog")
 
 

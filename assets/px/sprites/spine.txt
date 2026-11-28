@@ -1,0 +1,8 @@
+# spine 4x4
+# A pufferfish spine.
+
+@sprite
+..k.
+.kmk
+klyk
+.kk.

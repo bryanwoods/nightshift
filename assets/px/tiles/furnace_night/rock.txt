@@ -1,21 +1,21 @@
 # rock 16x16
-# The top of the furnace room's rough stone walls.
+# Rough stone blocks, each one lit on its top left edge.
 # rules: viewpoint, walls
 
 @tile
 kkkkkkkkkkkkkkkk
-kjjjkkjjjjkjjjjk
-jDjjjkjDjjjkjDjj
-jjjjkjjjjjkjjjjj
-kkjjjkkkjjjkkkjj
-jjkkjjjjkkjjjjkk
-jDjjjjDjjjjjDjjj
-jjjjkjjjjjjkjjjj
-kjjjjkkjjjjjkkjj
-jkkjjjjkkjjjjjkk
-jjjjDjjjjjDjjjjj
-jjjjjkjjjjjkjjjj
-kkjjjjkkjjjjkkjj
-jjkkjjjjkkjjjjkk
-jjjjjjjjjjjjjjjj
+kjjjjDkjjjjDkjjD
+kjDDDDkjDDDDkjDD
+kjDDDDkjDDDDkjDD
 kkkkkkkkkkkkkkkk
+jDkjjjjDkjjjjDkD
+jDkjDDDDkjDDDDkD
+jDkjDDDDkjDDDDkD
+kkkkkkkkkkkkkkkk
+kjjjjjDkjjjjDkjD
+kjDDDDDkjDDDDkjD
+kjDDDDDkjDDDDkjD
+kkkkkkkkkkkkkkkk
+jjDkjjjjDkjjjjDD
+jDDkjDDDDkjDDDDD
+jDDkjDDDDkjDDDDD

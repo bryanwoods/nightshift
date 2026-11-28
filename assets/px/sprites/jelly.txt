@@ -1,0 +1,16 @@
+# jelly 11x12
+# A glassy pink jellyfish with frilly stinging tentacles.
+
+@sprite
+...kkkkk...
+..kxxFFFk..
+.kxFFFFFBk.
+kFxFFFFFFBk
+kFFFFFFFBBk
+kBFBFBFBFBk
+.kkFkFkFkk.
+.F.E.F.E.F.
+..F.E.F.E..
+.E.F...F.E.
+..F.E..E.F.
+.F...E...F.

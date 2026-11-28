@@ -144,6 +144,11 @@
               "goto": "nook_wear_midnight"
             },
             {
+              "text": "Neon pajamas.",
+              "if_item": "pj_neon",
+              "goto": "nook_wear_neon"
+            },
+            {
               "text": "Never mind."
             }
           ]
@@ -351,6 +356,21 @@
         },
         {
           "text": "You change into the moon pajamas behind the hedge."
+        }
+      ]
+    },
+    "nook_wear_neon": {
+      "lines": [
+        {
+          "cmd": "wear",
+          "outfit": "neon"
+        },
+        {
+          "cmd": "sfx",
+          "name": "rustle"
+        },
+        {
+          "text": "You change into the neon pajamas behind the hedge. They glow like the arcade."
         }
       ]
     },

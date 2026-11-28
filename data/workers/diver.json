@@ -1,0 +1,33 @@
+{
+  "id": "diver",
+  "todo": "TODO(Tadzio): name the Diver! The look and lines are a first try.",
+  "name": "The Diver",
+  "music": "battle_loop",
+  "job": "Feeds the fish all night",
+  "sprite": "diver",
+  "idle_frames": 4,
+  "patience": 50,
+  "hours": 14,
+  "hit_damage": 3,
+  "patterns": [
+    { "type": "school", "duration": 7, "schools": 4, "size": 9, "speed": 46, "color": "aqua", "water": true },
+    { "type": "sharks", "duration": 7, "count": 7, "speed": 80, "water": true },
+    { "type": "puffers", "duration": 7, "count": 5, "spines": 8, "water": true },
+    { "type": "jellies", "duration": 7, "count": 9, "speed": 22, "water": true },
+    { "type": "current", "duration": 7, "count": 22, "push": 40, "water": true }
+  ],
+  "task": {
+    "title": "Feed the fish",
+    "steps": [
+      { "label": "Carry the fish food", "line": "diver_help_1" },
+      { "label": "Sprinkle it in the tanks", "line": "diver_help_2" },
+      { "label": "Wave at the shark", "line": "diver_help_3" }
+    ]
+  },
+  "hustle_lines": ["diver_hustle", "diver_hustle_2", "diver_hustle_3", "diver_hustle_4"],
+  "dialogue": {
+    "intro": "diver_battle_intro",
+    "satisfied": "diver_satisfied",
+    "spared": "diver_spared"
+  }
+}

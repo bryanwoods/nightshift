@@ -1,0 +1,18 @@
+# shark_l 28x14
+# A shark swimming left: grey back, white belly, a tall fin and a row of teeth.
+
+@sprite
+...........kk...............
+..........ksfk..............
+.........ksffk..............
+........kssffk..............
+.....kkkksssfkkkkkkk.....kk.
+...kkssssssssssssssskk..ksk.
+..ksxssssssssssddddddsk.ksk.
+.ksxkxsssskskskdddddddkksdk.
+kssssssssssssssdddddddddddk.
+kmmmkmkmmmmmmmmmmmmmdddkkk..
+.kmmmmmmmmmmmmmmmmmkdkdk.kk.
+..kkkmmmmmmmmmmkkkkk.kdk.ksk
+.....kkkkkkkkfdk......kk..kk
+............kkk.............

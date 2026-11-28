@@ -1,21 +1,21 @@
 # counter 16x16
-# The checkout counter with a cash register and a lamp.
+# The checkout counter: a lit wooden top, a green front and a register with a glowing screen.
 # rules: viewpoint, walls, warm
 
 @tile
-xxxxxxxxuuuuuuuu
-xxxxxxkkkkkuuuuu
-xxxxxksssssskuuu
-xxxxxkslmlsskuuu
-xxxxxksssssskkuu
+mmmmmmmuxxxuuuuf
+mxxxxxkffffduuuf
+mxxxxxkfiwwduuuf
+mxxxmxkflmsduuuf
+mxxmxxkfdddduuuf
 kkkkkkkkkkkkkkkk
-kjjjjjjjjjjjjjjk
-kooooooooooooook
+yyyyyyyyyyyyyyyj
+yjjjjjjjjjjjjjjj
+DDDDDDDDDDDDDDDD
+iiiiiiiiiiiiiiiv
+iwwwwwwwwwwwwwwv
+iwvwwwvwwwvwwwvv
+iwvwwwvwwwvwwwvv
+iwwwwwwwwwwwwwwv
+ivvvvvvvvvvvvvvv
 kkkkkkkkkkkkkkkk
-kvvvvvvvvvvvvvvk
-kvwvvvvvvvvvvwvk
-kvvvvvvvvvvvvvvk
-kvvvvvvvvvvvvvvk
-kvvvvvvvvvvvvvvk
-kkkkkkkkkkkkkkkk
-kddddddddddddddk
